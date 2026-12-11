@@ -280,7 +280,7 @@ a {
   object-fit: contain;
   object-position: top;
   opacity: 0;
-  animation: fadeSlideshow 12s infinite;
+  animation: fadeSlideshow 16s infinite;
   /* border: 1px solid red; */
 }
 
@@ -294,6 +294,10 @@ a {
 
 .header-row-right-div img:nth-child(3) {
   animation-delay: 8s;
+}
+
+.header-row-right-div img:nth-child(4) {
+  animation-delay: 12s;
 }
 
 @keyframes fadeSlideshow {
